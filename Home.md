@@ -1,1 +1,1 @@
-![night_logo](https://github.com/semjon00/EchoMorph/assets/54073010/0f61e3d2-d4e5-4857-88ad-46df818bddaf)
+![EchoMorph poster](https://github.com/semjon00/EchoMorph/assets/54073010/e9484f09-091a-487d-ad5e-5a817d0201fa)
